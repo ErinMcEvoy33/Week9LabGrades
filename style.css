@@ -1,0 +1,48 @@
+.titlecontainer{
+    text-align: center;    
+    margin-bottom: 50px;
+}
+
+.Title{
+    font-family: "Georgia", "Times New Roman", serif; 
+    color: #3f2e1e;
+    letter-spacing: 1px;
+    border: 1px solid black;
+    display: inline-block;    
+    background-color: #FFEB99;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.formcontainer{
+    text-align: center;    
+}
+
+#subjectgrades{
+    font-family: "Georgia", "Times New Roman", serif; 
+    color: #3f2e1e;
+    letter-spacing: 1px;
+    border: 1px solid black;
+    width: fit-content;        
+    background-color: #FFEB99;
+    border-radius: 15px;
+    padding: 20px;
+	margin:0 auto;
+	margin-bottom:20px;
+}
+
+#button {
+    display: block;
+    margin: 20px auto;     
+}
+#grades{
+	font-family: "Georgia", "Times New Roman", serif; 
+    color: #3f2e1e;
+    letter-spacing: 1px;
+    border: 1px solid black;
+    width: fit-content;      
+    background-color: #FFEB99;
+    border-radius: 15px;
+    padding: 20px;
+	margin:0 auto;
+}
